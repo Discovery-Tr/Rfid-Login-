@@ -1,4 +1,4 @@
-# Login_Son - RFID kartlı Windows giriş ve şifre yazıcı
+# Arduino ile RFID Kartlı Login
 
 Arduino Micro (ATmega32U4) tabanlı bir USB klavye. RFID kart okutulunca tanımlı kart için:
 
