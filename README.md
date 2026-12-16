@@ -91,6 +91,3 @@ SketchUp dosyaları (`.skb`, `.skp`) bu repoda yoktur.
 
 ---
 
-## Fotoğraf
-
-![Login_Son projesi fotoğrafı](docs/foto.jpg)
