@@ -12,8 +12,6 @@ Bu projede şifreler ve kart UID'si kodun içinde düz metin olarak tutulur. Bu 
 
 ## Devre
 
-![Arduino Micro pinout](docs/arduino-micro-pinout.png)
-
 
 ![Devre şeması](docs/login-son-sema.png)
 
