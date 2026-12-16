@@ -5,7 +5,7 @@
 
   <!-- Arduino (Leonardo / Micro) -->
   <rect x="60" y="110" width="260" height="400" rx="10" fill="#e8f4fb" stroke="#1f6f9f" stroke-width="2"/>
-  <text x="190" y="140" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f6f9f">Arduino Leonardo / Micro</text>
+  <text x="190" y="140" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f6f9f">Arduino Micro</text>
   <text x="190" y="158" text-anchor="middle" font-size="11" fill="#555">(ATmega32U4)</text>
 
   <!-- Arduino pins on right edge -->
@@ -66,7 +66,7 @@
 
   <!-- Buttons (INPUT_PULLUP, active LOW) -->
   <g>
-    <text x="520" y="455" font-size="13" fill="#222">Butonlar: bir ucu pine, diğer ucu GND'ye</text>
+    <text x="600" y="455" font-size="13" fill="#222">Butonlar: bir ucu pine, diğer ucu GND'ye</text>
   </g>
   <g fill="none" stroke="#333" stroke-width="2">
     <path d="M320 436 H380 V470 H400"/>
@@ -77,11 +77,21 @@
     <rect x="400" y="455" width="40" height="20" fill="#f2f2f2" stroke="#333"/>
     <rect x="400" y="485" width="40" height="20" fill="#f2f2f2" stroke="#333"/>
     <rect x="400" y="515" width="40" height="20" fill="#f2f2f2" stroke="#333"/>
-    <text x="520" y="470" font-size="13" fill="#222">Buton 1 (D9): Windows kilit / giriş</text>
-    <text x="520" y="500" font-size="13" fill="#222">Buton 2 (D8): Sosyal medya şifresi 1</text>
-    <text x="520" y="530" font-size="13" fill="#222">Buton 3 (D7): Sosyal medya şifresi 2</text>
+    <text x="600" y="470" font-size="13" fill="#222">Buton 1 (D9): Windows kilit / giriş</text>
+    <text x="600" y="500" font-size="13" fill="#222">Buton 2 (D8): Sosyal medya şifresi 1</text>
+    <text x="600" y="530" font-size="13" fill="#222">Buton 3 (D7): Sosyal medya şifresi 2</text>
   </g>
 
+  <g fill="none" stroke="#333" stroke-width="2">
+    <path d="M440 470 H490"/>
+    <path d="M440 500 H490"/>
+    <path d="M440 530 H490"/>
+  </g>
+  <g font-size="13" font-weight="bold" fill="#333">
+    <text x="496" y="475">GND</text>
+    <text x="496" y="505">GND</text>
+    <text x="496" y="535">GND</text>
+  </g>
   <!-- GND rail -->
   <g fill="none" stroke="#333" stroke-width="2">
     <path d="M400 470 H380 V480"/>

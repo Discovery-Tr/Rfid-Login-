@@ -1,6 +1,6 @@
 # Login_Son - RFID kartlı Windows giriş ve şifre yazıcı
 
-Arduino Leonardo / Micro (ATmega32U4) tabanlı bir USB klavye. RFID kart okutulunca tanımlı kart için:
+Arduino Micro (ATmega32U4) tabanlı bir USB klavye. RFID kart okutulunca tanımlı kart için:
 
 - **Buton 1 (D9):** Oturum açıksa Windows+L ile kilitler; kilitliyse Ctrl+Alt+Del yapıp Windows şifresini yazar.
 - **Buton 2 (D8):** Bir sosyal medya şifresini yazar.
